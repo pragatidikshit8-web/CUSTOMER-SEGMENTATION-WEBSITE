@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Customer Segmentation</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<header>
+  <h1>Customer Segmentation Dashboard</h1>
+  <p>Analyze customer behavior using clustering</p>
+</header>
+
+<div class="container">
+
+  <!-- Prediction -->
+  <div class="card">
+    <h2>Predict Customer</h2>
+
+    <input type="number" id="income" placeholder="Annual Income">
+    <input type="number" id="score" placeholder="Spending Score">
+
+    <button onclick="predict()">Predict</button>
+
+    <h3 id="result"></h3>
+  </div>
+
+  <!-- Chart -->
+  <div class="card">
+    <h2>Customer Distribution</h2>
+    <canvas id="chart"></canvas>
+  </div>
+
+</div>
+
+<footer>
+  <p>Built using K-Means Clustering</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
